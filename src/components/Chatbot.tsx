@@ -19,13 +19,13 @@ const chatbotReplies = {
 
   "contact": "You can contact us at +91 123 123 123 or message us here anytime.",
   "phone": "You can reach us at +91 XXXXX XXXXX.",
-  "call": "You can call us anytime at +91 XXXXX XXXXX.",
-  "visit us":"https://www.instagram.com/designloom.studio?igsh=MWx3NDUwZHFkMHlk this is our instagram page"
+ "call": "You can call us anytime at +91 XXXXX XXXXX.",
+"visit us": "https://www.instagram.com/designloom.studio?igsh=MWx3NDUwZHFkMHlk this is our instagram page",
 
-  "services list": "SEO, Google Ads, Social Media Marketing, Branding, Website Development.",
+"services list": "SEO, Google Ads, Social Media Marketing, Branding, Website Development.",
 
-  "google ads": "Yes! We manage high-ROI Google Ads campaigns.",
-  "ads": "We run Google Ads & Meta Ads to get fast leads.",
+"google ads": "Yes! We manage high-ROI Google Ads campaigns.",
+"ads": "We run Google Ads & Meta Ads to get fast leads.",
   "facebook ads": "Yes! We manage Facebook & Instagram Ads.",
 
   "social media": "We handle complete social media management & ad campaigns.",
